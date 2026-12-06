@@ -145,7 +145,7 @@ class Knight(Enemy):
 
 class Dragon(Enemy):
     """Hard: huge HP pool."""
-    MAX_HP, MAX_POISE, MAX_SP = 100, 15, 8
+    MAX_HP, MAX_POISE, MAX_SP = 100, 12, 8
     SYMBOL = "🐉"
 
     def __init__(self):

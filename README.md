@@ -3,8 +3,7 @@
 **Group 3** - Software Engineering Fundamentals (SEC. 003)
 **Submitted by:** Nardriel Kinsley Trongcoso, Yalda Yaqubi
 **Submitted to:** Professor Ayesha Manzer
-**GitHub repository:** (add the public URL of comp120_assignment3)
-
+**GitHub repository:** https://github.com/Nardriel-Kinsley-Trongcoso/comp120_assignment3.git
 ## Description and objective
 Dicebreak is a 1v1 turn-based dice duel against the computer. Both fighters secretly pick an action at the same time, roll a die (shown as ⚀ to ⚅) and compare results. Reduce your opponent's **HP** to 0 to win, and **Break** their Poise to land free 1.5x hits.
 
