@@ -80,3 +80,9 @@ Pick an opponent with the **New game vs** buttons (👺 Goblin, ♞ Knight, 🐉
 
 ## Libraries
 Python standard library only: `tkinter`, `abc`, `random`, `unittest`.
+
+## Group contributions
+| Member | Contribution |
+|--------|--------------|
+| Nardriel Kinsley Trongcoso | Coming up with concepts, Making Brainstorm Board, Constructing the project, Testing the Project, Polishing |
+| Yalda Yaqubi | Discussing Ideas, Recommending Changes, Pointing out Design Flaws, Keeping up with Communication, Ensuring the project is submitted on time |
