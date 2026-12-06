@@ -3,14 +3,14 @@
 **Group 3** - Software Engineering Fundamentals (SEC. 003)
 **Submitted by:** Nardriel Kinsley Trongcoso, Yalda Yaqubi
 **Submitted to:** Professor Ayesha Manzer
-**GitHub repository:** https://github.com/Nardriel-Kinsley-Trongcoso/comp120_assignment3.git
+**GitHub repository:** https://github.com/Nardriel-Kinsley-Trongcoso/comp120_assignment3
 ## Description and objective
 Dicebreak is a 1v1 turn-based dice duel against the computer. Both fighters secretly pick an action at the same time, roll a die (shown as ⚀ to ⚅) and compare results. Reduce your opponent's **HP** to 0 to win, and **Break** their Poise to land free 1.5x hits.
 
 ## How to run
 Requires Python 3.8+ (Tkinter ships with the standard Python installer).
 ```
-git clone <repository URL>
+git clone https://github.com/Nardriel-Kinsley-Trongcoso/comp120_assignment3
 cd comp120_assignment3
 python main.py
 ```
