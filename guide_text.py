@@ -6,7 +6,7 @@ GUIDE = """\
 Reduce your opponent's HP to 0. Break their Poise to land free 1.5x hits.
 
 # CHOOSE AN OPPONENT
-Goblin (easy): 30 HP, 10 Poise, 7 SP. Reckless, rarely defends.
+Goblin (easy): 35 HP, 10 Poise, 7 SP. Reckless, rarely defends.
 Knight (medium): 50 HP, 15 Poise, 10 SP. Same stats as you.
 Dragon (hard): 100 HP, 12 Poise, 8 SP.
 You always have 50 HP, 15 Poise and 10 SP.
