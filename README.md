@@ -35,7 +35,7 @@ Pick an opponent with the **New game vs** buttons (👺 Goblin, ♞ Knight, 🐉
 | You ⚔️ | 50 | 15 | 10 | |
 | Goblin 👺 (easy) | 30 | 10 | 7 | Rarely defends |
 | Knight ♞ (medium) | 50 | 15 | 10 | Same stats as the player |
-| Dragon 🐉 (hard) | 100 | 15 | 8 | |
+| Dragon 🐉 (hard) | 100 | 12 | 8 | |
 
 **Type triangle:** Slash beats Pierce, Pierce beats Blunt, Blunt beats Slash. Every variant counts as its parent type.
 
