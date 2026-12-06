@@ -32,7 +32,7 @@ Pick an opponent with the **New game vs** buttons (👺 Goblin, ♞ Knight, 🐉
 | Fighter | HP | Poise | SP | Notes |
 |---------|----|-------|----|-------|
 | You ⚔️ | 50 | 15 | 10 | |
-| Goblin 👺 (easy) | 30 | 10 | 7 | Rarely defends |
+| Goblin 👺 (easy) | 35 | 10 | 7 | Rarely defends |
 | Knight ♞ (medium) | 50 | 15 | 10 | Same stats as the player |
 | Dragon 🐉 (hard) | 100 | 12 | 8 | |
 
