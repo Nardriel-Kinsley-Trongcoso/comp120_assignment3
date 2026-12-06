@@ -126,7 +126,7 @@ class Enemy(Fighter):
 
 class Goblin(Enemy):
     """Easy: low stats and reckless (rarely defends)."""
-    MAX_HP, MAX_POISE, MAX_SP = 30, 10, 7
+    MAX_HP, MAX_POISE, MAX_SP = 35, 10, 7
     SYMBOL = "👺"
     DEFENSE_WEIGHT = 1
 
