@@ -23,11 +23,11 @@ Pick an opponent with the **New game vs** buttons (👺 Goblin, ♞ Knight, 🐉
 | Stat | Rule |
 |------|------|
 | HP | At 0 you lose. |
-| Poise | At 0 you are **Broken**. |
+| Poise | At 0 DICEBREAK occurs and you get stunned for 1 turn. |
 | SP (special skill points) | Spent on special attacks and defenses. +1 per turn, +1 extra for winning an attack clash. Everyone starts with a full pool. |
 | Dice | Each fighter rolls 1d6 per turn. Roll = die + action bonus (mod) + type advantage (type) + Evade bonus. |
 | Type advantage | +2 to the roll in an attack clash. |
-| Break | Skip your next turn, take 1.5x HP damage, then Poise refills to full. |
+| DICEBREAK | Stunned for 1 turn, take 1.5x HP damage, then Poise refills to full. |
 
 | Fighter | HP | Poise | SP | Notes |
 |---------|----|-------|----|-------|
