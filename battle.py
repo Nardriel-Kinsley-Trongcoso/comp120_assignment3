@@ -171,5 +171,5 @@ class Battle:
                 s.fighter.recover_from_break()
                 log.append(f"• {s.name} recovers - Poise refilled.")
             elif s.fighter.is_broken():
-                log.append(f"★ {s.name} {'are' if s.name == 'You' else 'is'} BROKEN! Skips next turn, takes 1.5x damage.")
+                log.append(f"★ {s.name} {'are' if s.name == 'You' else 'is'} poise BROKEN! Stunned for 1 turn! Takes 1.5x damage.")
         return log
