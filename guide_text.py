@@ -19,7 +19,7 @@ The battle log shows each roll as, for example:  Heavy Slash ⚃ 4 -1 mod +2 typ
 
 # YOUR BARS
 HP: your health. At 0 you lose.
-Poise: your balance. At 0 you are BROKEN.
+Poise: your balance. At 0 DICEBREAK occurs and you are stunned for 1 turn.
 SP (special skill points): spent on special attacks and defenses. You gain +1 SP each turn, +1 extra for winning an attack clash.
 
 # THE TYPE TRIANGLE
@@ -41,8 +41,8 @@ Evade (3 SP): if your roll beats the attack, you take nothing and get +2 on your
 Defense vs Defense: nothing happens, both recover 3 Poise.
 You cannot pick an action you cannot afford.
 
-# BROKEN
-At 0 Poise you skip your next turn and take 1.5x HP damage. Then your Poise refills.
+# DICEBREAK
+At 0 Poise you get stunned for 1 turn and take 1.5x HP damage. Then your Poise refills.
 
 # TIPS
 - Standard attacks never cost SP, so you can always fight.
